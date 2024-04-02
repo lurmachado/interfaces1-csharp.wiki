@@ -21,6 +21,6 @@ Tax: 10.00<br>
 Total payment: 60.00<br><br>
 
 **Calculations:**<br>
-Duration = (25/06/2018 14:40) - (25/06/2018 10:30) = 4:10 = 5 hoursbr>
-Basic payment = 5 * 10 = 50br>
-Tax = 50 * 20% = 50 * 0.2 = 10br>
+Duration = (25/06/2018 14:40) - (25/06/2018 10:30) = 4:10 = 5 hours<br>
+Basic payment = 5 * 10 = 50<br>
+Tax = 50 * 20% = 50 * 0.2 = 10<br>
