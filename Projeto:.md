@@ -8,3 +8,19 @@ locação), bem como o valor por hora e o valor diário de locação. O programa
 deve então gerar a nota de pagamento (contendo valor da locação, valor do
 imposto e valor total do pagamento) e informar os dados na tela. Veja os
 exemplos.
+
+Enter rental data <br>
+Car model: Civic<br>
+Pickup (dd/MM/yyyy hh:mm): 25/06/2018 10:30<br>
+Return (dd/MM/yyyy hh:mm): 25/06/2018 14:40<br>
+Enter price per hour: 10.00<br>
+Enter price per day: 130.00<br>
+INVOICE:<br>
+Basic payment: 50.00<br>
+Tax: 10.00<br>
+Total payment: 60.00<br><br>
+
+# Calculations:<br>
+Duration = (25/06/2018 14:40) - (25/06/2018 10:30) = 4:10 = 5 hoursbr>
+Basic payment = 5 * 10 = 50br>
+Tax = 50 * 20% = 50 * 0.2 = 10br>
